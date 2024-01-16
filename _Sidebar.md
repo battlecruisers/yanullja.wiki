@@ -8,14 +8,14 @@
 <summary>데일리 스크럼</summary>
 <ul>
 <li><a href="https://github.com/battlecruisers/yanullja/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC">2주차</li>
-<li>3주차</li>
+<li><a href="https://github.com/battlecruisers/yanullja/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC">3주차</li>
+<li>4주차</li>
 </ul>
 </details>
 
 <details>
 <summary>회의록</summary>
 <ul>
-<li>2주차</li>
-<li>3주차</li>
+<li><a href="">0115 회의록</li>
 </ul>
 </details>
