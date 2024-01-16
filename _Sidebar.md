@@ -1,6 +1,6 @@
 <h1>🎮 BattleCruisers</h1>
 <ul>
-<li><a href="https://github.com/battlecruisers/yanullja/wiki/%ED%8C%80-%EC%86%8C%EA%B0%9C">팀 소개</li>
+<li><a href="https://github.com/battlecruisers/yanullja/wiki/%F0%9F%8E%AE-BattleCruisers">팀 소개</li>
 </ul>
 
 <h1>📝 기록</h1>
