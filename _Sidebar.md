@@ -7,7 +7,7 @@
 <details>
 <summary>데일리 스크럼</summary>
 <ul>
-<li>2주차</li>
+<li><a href="https://github.com/battlecruisers/yanullja/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC">2주차</li>
 <li>3주차</li>
 </ul>
 </details>
