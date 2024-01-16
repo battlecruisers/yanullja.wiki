@@ -3,6 +3,15 @@
 <li><a href="https://github.com/battlecruisers/yanullja/wiki/%F0%9F%8E%AE-BattleCruisers">팀 소개</li>
 </ul>
 
+<h1>🏡 YaNullJa 🌴</h1>
+<ul>
+<li>프로젝트 소개</li>
+<li>기획 및 디자인</li>
+<li>아키텍처 구조 </li>
+<li>기술 스택</li>
+<li>API 명세서</li>
+</ul>
+
 <h1>📝 기록</h1>
 <details>
 <summary>데일리 스크럼</summary>
