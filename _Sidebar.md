@@ -25,6 +25,7 @@
 <details>
 <summary>회의록</summary>
 <ul>
-<li><a href="">0115 회의록</li>
+<li><a href="https://github.com/battlecruisers/yanullja/wiki/0115-%ED%9A%8C%EC%9D%98%EB%A1%9D">0115 회의록</li>
+<li><a href="https://github.com/battlecruisers/yanullja/wiki/0116-%ED%9A%8C%EC%9D%98%EB%A1%9D">0116 회의록</li>
 </ul>
 </details>
