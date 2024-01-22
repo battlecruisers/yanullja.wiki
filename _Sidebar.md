@@ -18,7 +18,7 @@
 <ul>
 <li><a href="https://github.com/battlecruisers/yanullja/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC">2주차</li>
 <li><a href="https://github.com/battlecruisers/yanullja/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC">3주차</li>
-<li>4주차</li>
+<li><a href="https://github.com/battlecruisers/yanullja/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%81%AC%EB%9F%BC">4주차</li>
 </ul>
 </details>
 
